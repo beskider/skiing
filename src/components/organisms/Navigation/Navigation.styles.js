@@ -42,7 +42,7 @@ export const Logo = styled(NavLink)`
   align-items: center;
   padding-left: 1rem;
   &:hover {  
-    filter: brightness(1.5);
+    filter: brightness(1.75);
     transition-duration: 0.5s;  
   }
 `
