@@ -13,6 +13,12 @@ export const TRAIL_RATINGS = {
   BLACK: 'black',
 };
 
+export const RESORT_STATUS = {
+  OPEN: 'open',
+  CLOSED: 'closed',
+  UNKNOWN: 'unknown'
+}
+
 export const ResortShape = {
     id: PropTypes.string,
     name: PropTypes.string,

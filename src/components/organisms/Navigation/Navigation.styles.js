@@ -1,4 +1,4 @@
-import { NavLink, Link } from 'react-router-dom';
+import { NavLink } from 'react-router-dom';
 import styled from 'styled-components';
 
 export const Wrapper = styled.nav`
@@ -32,32 +32,6 @@ export const RightGroup = styled.div`
   justify-content: end;
   align-items: center;
   padding-right: 1rem; 
-`
-
-export const Logo = styled(NavLink)`
-  text-decoration: none;
-  height: 100%;
-  display: flex;
-  justify-content: start;
-  align-items: center;
-  padding-left: 1rem;
-  &:hover {  
-    filter: brightness(1.75);
-    transition-duration: 0.5s;  
-  }
-`
-
-export const LogoImage = styled.img`    
-  height: 100%;
-  object-fit: contain;
-  display: none;
-  ${({ theme }) => theme.mediaQuery.tablet} {
-    display: unset;
-  }
-`
-
-export const LogoTitle = styled.h1`    
-  color: ${({ theme }) => theme.color.lighterBlue};
 `
 
 export const MenuContainer = styled.div`

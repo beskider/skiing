@@ -22,7 +22,7 @@ export const FigureWrapper = styled.div`
   flex-direction: column;
   align-items: center;
   gap: 5px;
-  width: 50px;
+  width: 50px;  
 `;
 
 export const StyledItem = styled.div`

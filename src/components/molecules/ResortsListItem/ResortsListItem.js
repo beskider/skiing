@@ -7,6 +7,7 @@ import { ReactComponent as DeleteIcon } from "assets/icons/delete-icon.svg";
 import PropTypes from 'prop-types';
 import { useContext } from "react";
 import { ResortContext } from "providers/ResortsProvider";
+import { StatusIcon } from 'components/atoms/StatusIcon/StatusIcon';
 
 export const ResortsListItem = ({ resort: { id, name, place, lifts, trailRatings = [], www } }) => {
   
@@ -14,7 +15,8 @@ export const ResortsListItem = ({ resort: { id, name, place, lifts, trailRatings
 
   return (
     <Wrapper>
-      <FigureWrapper>
+      <StatusIcon />     
+      <FigureWrapper> 
         <ResortIcon value={getMaxTrailDifficulty(trailRatings)}>{countLifts(lifts)}</ResortIcon>
         <ResortDifficultyBar trailRatings={trailRatings}/>   
       </FigureWrapper>      

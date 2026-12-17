@@ -1,4 +1,5 @@
-import { Wrapper, LeftGroup, RightGroup, Logo, LogoImage, LogoTitle, StyledNavLink, MenuContainer } from "./Navigation.styles"
+import { Wrapper, LeftGroup, RightGroup, StyledNavLink, MenuContainer } from "./Navigation.styles"
+import { Logo } from 'components/molecules/Logo/Logo';
 import { useEffect, useState } from 'react';
 import { NavigationSearchButton } from 'components/molecules/NavigationSearchButton/NavigationSearchButton';
 import { LanguageSwitcher } from "components/molecules/LanguageSwitcher/LanguageSwitch";
@@ -6,10 +7,6 @@ import Hamburger from 'hamburger-react';
 import { theme } from 'assets/styles/theme';
 import { useWindowSize } from 'hooks/useWindowSize';
 import { useTranslation } from 'react-i18next';
-
-import { NavLink } from 'react-router-dom';
-
-import logoImg from 'assets/images/logo.png';
 
 export const Navigation = ({ setShowNewsPanel }) => {
 
@@ -36,10 +33,7 @@ export const Navigation = ({ setShowNewsPanel }) => {
   return (
     <Wrapper >
       <LeftGroup>
-          <Logo to="/map">
-            <LogoImage src={logoImg} alt="Skiing logo" />
-            <LogoTitle>Skiing</LogoTitle>
-          </Logo>
+        <Logo />
       </LeftGroup>
       <MenuContainer $isHamburgerOpen={isHamburgerOpen}>
         <StyledNavLink onClick={toggleNavigation} to="/map">{t('navigation.map')}</StyledNavLink>
